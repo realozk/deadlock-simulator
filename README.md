@@ -1,6 +1,6 @@
 # Deadlock Simulator
 
-Umm Al-Qura University — CS3608 Operating Systems, Assignment 2
+Umm Al-Qura University — CS3608 Operating Systems, Assignment 2 LLM Assisted Course Simulation
 
 Interactive web app that visualizes how processes acquire resources, wait, and
 deadlock — with a live Resource Allocation Graph, detection and recovery.
